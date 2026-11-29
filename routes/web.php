@@ -10,9 +10,7 @@ use App\Http\Controllers\PerpusPeminjamanController;
 use App\Http\Controllers\LaporanController;
 use App\Http\Controllers\PerpusLaporanController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [MataKuliahController::class, 'index']);
 
 // ===== Pertemuan 13: Latihan =====
 Route::prefix('matakuliah')->group(function () {
