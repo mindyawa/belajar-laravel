@@ -97,3 +97,9 @@ Route::prefix('laporan')->group(function () {
     Route::get('/pdf', [LaporanController::class, 'exportPdf']);
     Route::get('/excel', [LaporanController::class, 'exportExcel']);
 });
+
+
+// ===== Pertemuan 18: Latihan =====
+Route::get('/kontak', function () {
+    return view('kontak');
+});
