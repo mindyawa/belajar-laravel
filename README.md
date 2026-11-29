@@ -25,7 +25,7 @@ Aplikasi web berbasis **Laravel 12** dan **MySQL** yang dibangun bertahap sebaga
 ## Cara Menjalankan Proyek
 1. Clone repositori:
    ```
-   git clone [URL repositori GitHub kamu]
+   git clone https://github.com/mindyawa/belajar-laravel.git
    cd belajar-laravel
    ```
 2. Install dependensi:
